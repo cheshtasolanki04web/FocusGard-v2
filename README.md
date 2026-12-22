@@ -59,7 +59,11 @@ A push button allows temporary phone interaction when required. After the permit
 - Ultrasonic Sensing
 - Digital Input/Output
 - Hardware Prototyping
+## Project Gallery
 
+![FocusGuard v2.0](working1.jpeg)
+[FocusGuard v2.0](working2.jpeg)
+[FocusGuard v2.0](working3.jpeg)
 ## Project Status
 
 Developed as an academic embedded systems project.
